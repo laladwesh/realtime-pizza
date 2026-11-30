@@ -32,7 +32,7 @@ let mongoStore = new MongoStore({
     mongoUrl:process.env.MONGO_CONNECTION_URL,
     collection: 'sessions'
 })
-//emitter
+//event emitter
 const eventEmitter = new Emitter()
 app.set('eventEmitter' , eventEmitter)
 
